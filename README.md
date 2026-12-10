@@ -144,3 +144,14 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+## Bookstore lab
+
+The Book class stores a title and checks that the page count is an integer.
+Calling turn_page() prints a page-turning message.
+
+The Coffee class stores a size and price. It accepts Small, Medium, or Large.
+Calling tip() prints a message and increases that coffee's price by 1.
+
+## Test results
+
+![All seven bookstore tests passing](screenshots/bookstore-tests.png)
